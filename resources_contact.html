@@ -26,13 +26,13 @@
     </header>
     <main id="main">
 
-<section>
+<section class="photo-section">
   <img src="images/resources_ginsberg.jpg" alt="Resources for every stage of an engaged learning experience">
   <h2>Your Toolkit for Every Stage</h2>
-  <p>All of the templates, worksheets, and guides referenced throughout this site, gathered in one place for quick access, organized by the stage of your project. Questions along the way? Reach out to the Engaged Learning Office using the contact information below.</p>
+  <p>This page lists every template, worksheet, and guide on the site, sorted by project stage. If you have questions, contact the Engaged Learning Office using the information at the bottom of the page.</p>
 </section>
 
-<section id="prep-resources">
+<section id="prep-resources" class="photo-section">
   <img src="images/resources_preparing_for_your_experience.avif" alt="Resources for preparing for your experience">
   <h2>Preparing for Your Experience</h2>
   <p>Templates for reflecting on your positionality, assessing team readiness, and scoping the project before you begin. See <a href="prep.html">Preparing for Your Experience</a> for full guidance.</p>
@@ -47,7 +47,7 @@
   </ul>
 </section>
 
-<section id="starting-resources">
+<section id="starting-resources" class="photo-section">
   <img src="images/resources_ginsberg.jpg" alt="Resources for starting your experience">
   <h2>Starting the Experience</h2>
   <p>Templates for launching a professional partnership: first outreach, kickoff meetings, and formal agreements.</p>
@@ -61,7 +61,7 @@
   </ul>
 </section>
 
-<section id="during-resources">
+<section id="during-resources" class="photo-section">
   <img src="images/resources_during_your_experience.jpg" alt="Resources for during your experience">
   <h2>During Your Experience</h2>
   <p>Worksheets for fieldwork, user research, feedback management, and tracking sponsor communication while your project is active. See <a href="your_exp.html">Starting Your Experience</a> for full guidance.</p>
@@ -76,7 +76,7 @@
   </ul>
 </section>
 
-<section id="wrap-up">
+<section id="wrap-up" class="photo-section">
   <img src="images/resources_wrapping_up.jpg" alt="Resources for wrapping up your experience and planning next steps">
   <h2>Wrapping Up &amp; Next Steps</h2>
   <p>A project is not complete simply because the final deliverable has been handed over. These resources help you close responsibly, evaluate your outcomes, and translate your experience into resume, portfolio, and interview content.</p>
@@ -100,8 +100,7 @@
   </article>
 </section>
 
-
-        <!-- Content adapted from the client-provided "SI 539 Client Project - ELO Content" brief, aggregating the Featured Resources & Handouts from each project phase. -->
+<!-- Content adapted from the client-provided "SI 539 Client Project - ELO Content" brief, aggregating the Featured Resources & Handouts from each project phase. -->
     </main>
 <aside class="contact-cta">
   <h2>Contact the Engaged Learning Office</h2>
@@ -116,9 +115,13 @@
       <address>
         <a href="mailto:umsi.engagement@umich.edu">umsi.engagement@umich.edu</a>
       </address>
-      <p>&copy; 2026 Regents of the University of Michigan</p>
+      <p>&copy; <span id="year"></span> Regents of the University of Michigan</p>
       <!-- This assignment used UMGPT for structuring and Claude for searching how to code the files. -->
     </footer>
+
+    <script>
+        document.getElementById("year").innerHTML = new Date().getFullYear();
+    </script>
 
 </body>
 
