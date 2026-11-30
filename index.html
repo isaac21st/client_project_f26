@@ -25,9 +25,9 @@
     </header>
     <main id="main">
     <section class="hero">
-      <h2>Build Skills. Work with Partners. Have an Impact.</h2>
+      <h2>Apply What You Learn with Real Partners</h2>
       <p>
-       The UMSI Engaged Learning Office connects students with opportunities to apply classroom knowledge to real challenges. Use this site to prepare for your experience, manage your work, and reflect on what you learned.
+       The UMSI Engaged Learning Office (ELO) matches students with partner organizations for project work. This site walks you through each stage of that work, from getting ready before you start to wrapping up when it ends.
       </p>
 
       <iframe width="560" height="315" src="https://www.youtube.com/embed/81ZO9RfIJEQ?si=tBp82YWZMl1u7CVS" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -37,35 +37,35 @@
 <section>
     <h2>Why Use This Resource?</h2>
 
-    <p>Real-world projects rarely follow a perfect plan. This site helps you find the right guidance when you need it, so you can spend less time searching for materials and more time learning, collaborating, and moving your project forward.
+    <p>Projects with real partners rarely go to plan. This site puts the ELO's templates, worksheets, and guides in one place, sorted by project stage, so you can find the one you need when something changes.
     </p>
         <img src="images/umsi_campusfall_umsibackpack_02.jpg" alt="A student wears a UMSI backpack in fall on the Diag.">
     <ul class="feature-list">
-        <li><strong>Follow a clear process:</strong> Move from preparation and project launch through active work, reflection, and responsible closeout.</li>
-        <li><strong>Find practical support:</strong> Access relevant templates, checklists, examples, and how-to guidance for common project needs.</li>
-        <li><strong>Build professional skills:</strong> Strengthen your communication, teamwork, project management, and ethical decision-making.</li>
-        <li><strong>Turn experience into evidence:</strong> Identify what you learned and communicate your impact in resumes, portfolios, and interviews.</li>
+        <li><strong>Go stage by stage:</strong> Each page covers one part of a project, from preparing to handing off your work.</li>
+        <li><strong>Find templates fast:</strong> Email templates, meeting agendas, checklists, and worksheets each come with a short note on what they're for.</li>
+        <li><strong>Practice professional skills:</strong> Get experience with client communication, teamwork, and project management.</li>
+        <li><strong>Use it in your job search:</strong> Guides on the Resources page show how to add a project to your resume and LinkedIn.</li>
     </ul>
 </section>
 
 <section class="stage-list">
     <h2>Guidance for Every Stage</h2>
-    <p>Engaged learning projects can change as new needs, constraints, and insights emerge. Find guidance for the stage of work you are navigating <strong>now.</strong></p>
+    <p>Projects change as you learn more about your partner's needs. Pick the stage your project is in right now.</p>
     <article>
       <h3>Start Here</h3>
-      <p>Set learning goals, understand the project context, examine your assumptions, define team roles, and establish a strong relationship with your partner.</p>
+      <p>Set learning goals, check your assumptions, and get to know your partner before the work starts.</p>
       <a class="cta" href="prep.html">Prepare for your experience</a>
     </article>
 
     <article>
       <h3>Navigate the Experience</h3>
-      <p>Manage projects and teams, conduct ethical research, communicate progress, respond to feedback, and work through unexpected challenges.</p>
+      <p>Keep the project on track, update your sponsor, and work with feedback when plans change.</p>
       <a class="cta" href="your_exp.html">Find active project resources</a>
     </article>
 
     <article>
       <h3>Wrap Up and Move Forward</h3>
-      <p>Complete a responsible handoff, evaluate your impact, reflect on your growth, and translate your work into resume, portfolio, and interview content.</p>
+      <p>Hand off your work so the partner can keep using it, then turn the project into resume and interview material.</p>
       <a class="cta" href="resources_contact.html#wrap-up">Plan your next steps</a>
     </article>
   </section>
@@ -85,7 +85,7 @@
 
      <article>
       <h3><a href="https://mcompass.umich.edu/_portal/tds-program-brochure?programid=11297">Alternative Fall Break</a></h3>
-      <p>Participate in a community-engaged learning experience during the University’s fall break.</p>
+      <p>Participate in a community-engaged learning experience during the University's fall break.</p>
     </article>
 
     <article>
@@ -109,8 +109,7 @@
     <p>Its mission is to facilitate transformational engaged learning experiences and enable innovative, sustainable, and mutually beneficial information solutions for local and global communities.</p>
   </section>
 
-
-        <!-- Content taken & modified from UMGPT with the prompt, "Write me a webpage of intro content to help meet the following requirements - this is for the home page": and then pasted in the client objectives & project requirements"
+<!-- Content taken & modified from UMGPT with the prompt, "Write me a webpage of intro content to help meet the following requirements - this is for the home page": and then pasted in the client objectives & project requirements"
         UMGPT. (2026). UMGPT ( GPT-5.6 Sol September 7th version) [Large language model]. -->
     </main>
   <aside class="contact-cta">
@@ -126,8 +125,12 @@
       <address>
         <a href="mailto:umsi.engagement@umich.edu">umsi.engagement@umich.edu</a>
       </address>
-      <p>&copy; 2026 Regents of the University of Michigan</p>
+      <p>&copy; <span id="year"></span> Regents of the University of Michigan</p>
       <!-- This assignment used UMGPT for structuring and Claude for searching how to code the files. -->
     </footer>
+
+    <script>
+        document.getElementById("year").innerHTML = new Date().getFullYear();
+    </script>
 </body>
 </html>
