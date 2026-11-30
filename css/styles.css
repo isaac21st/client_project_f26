@@ -38,8 +38,6 @@ main a:hover {
     background-color: #FFCB05;
 }
 
-/* Visible focus outline for keyboard users
-   Source: SI 539 Week 6 discussion repo (outline + outline-offset) */
 a:focus {
     outline: 3px solid #00274C;
     outline-offset: 2px;
@@ -327,12 +325,179 @@ footer a:hover {
     color: #FFCB05;
 }
 
-/* Larger screens: center the contact box under main
-   Mobile first, so this uses min-width only.
-   Source: SI 539 Week 6 lecture, Media Queries (slides 49, 56) */
+/* 404 page */
 
-@media (min-width: 60rem) {
+.not-found {
+    border-top: 0.4rem solid #FFCB05;
+    text-align: center;
+}
+
+.not-found h2 {
+    padding-left: 0;
+    border-left-style: none;
+}
+
+.error-code {
+    color: #00274C;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.help-links {
+    display: grid;
+    gap: 0.75rem;
+    padding-left: 0;
+    list-style-type: none;
+}
+
+main .help-links li {
+    margin-bottom: 0;
+    padding: 1rem;
+    background-color: #eef1f5;
+    border-top: 0.3rem solid #00274C;
+    border-radius: 0.5rem;
+}
+
+.help-links a {
+    font-weight: bold;
+}
+
+main .help-links p {
+    margin: 0.25rem 0 0;
+    color: #4b5563;
+}
+
+@media screen and (min-width: 48rem) {
+    .help-links {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .error-code {
+        font-size: 4.5rem;
+    }
+}
+
+/* Larger screens: center the contact box under main */
+
+@media screen and (min-width: 60rem) {
     .contact-cta {
         margin: 0 auto 2rem;
+    }
+}
+
+/* Desktop (1024px and up) */
+
+@media screen and (min-width: 64rem) {
+
+    /* Nav buttons in one row */
+    nav ul {
+        display: flex;
+        flex-direction: row;
+    }
+
+    nav li {
+        flex: 1;
+    }
+
+    /* Photo on the left, text and lists on the right.
+       Articles go full width underneath. */
+    .photo-section {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 0 2rem;
+    }
+
+    .photo-section > * {
+        grid-column: 1 / -1;
+    }
+
+    .photo-section > img {
+        grid-column: 1;
+        grid-row: 1 / span 4;
+        align-self: start;
+    }
+
+    .photo-section > h2,
+    .photo-section > p,
+    .photo-section > ul {
+        grid-column: 2;
+    }
+
+    /* Two-column card lists */
+    .card-grid,
+    .feature-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem;
+    }
+
+    .card-grid li,
+    .feature-list li {
+        margin-bottom: 0;
+    }
+
+    /* Next to a photo there's less room, so stack these */
+    .photo-section > .feature-list {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 2rem;
+        align-items: center;
+    }
+
+    .hero h2,
+    .hero p {
+        grid-column: 1;
+    }
+
+    .hero iframe {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+    }
+
+    .stage-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .stage-list h2,
+    .stage-list > p {
+        grid-column: 1 / -1;
+    }
+
+    .stage-list article {
+        margin-top: 0;
+    }
+
+    .program-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .program-list h2,
+    .program-list > p {
+        grid-column: 1 / -1;
+    }
+
+    .program-list article {
+        margin-top: 0;
+    }
+
+    .help-links {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 0 2rem;
     }
 }
