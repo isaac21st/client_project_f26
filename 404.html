@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Engaged Learning Resources | UMSI</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <a class="skip-link" href="#main">Skip to Main Content</a>
+        <img src="images/umsi_signature_vertical_informal_solidblue.jpg" class="logo" alt="University of Michigan School of Information">
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="prep.html">Preparing for Your Experience</a></li>
+                <li><a href="your_exp.html">Starting Your Experience</a></li>
+                <li><a href="resources_contact.html">Resources &amp; Contacts</a></li>
+            </ul>
+        </nav>
+        <h1>Page Not Found</h1>
+    </header>
+
+    <main id="main">
+        <section class="not-found">
+            <p class="error-code">Error 404</p>
+            <h2>We couldn't find that page</h2>
+            <p>The link may be old, or the address may have a typo. The page might also have moved when we reorganized the site.</p>
+            <a class="cta" href="index.html">Go to the Engaged Learning home page</a>
+        </section>
+
+        <section>
+            <h2>Where were you headed?</h2>
+            <p>You may have been looking for one of these:</p>
+            <ul class="help-links">
+                <li>
+                    <a href="prep.html">Preparing for your experience</a>
+                    <p>Learning goals, applying, and accepting a placement.</p>
+                </li>
+                <li>
+                    <a href="your_exp.html">Starting your experience</a>
+                    <p>Managing your project, working with feedback, and staying connected.</p>
+                </li>
+                <li>
+                    <a href="resources_contact.html">Resources and contacts</a>
+                    <p>Templates, checklists, and who to ask for help.</p>
+                </li>
+                <li>
+                    <a href="index.html#featured-programs">Featured programs</a>
+                    <p>AI Clinic, A2 Data Dive, Alternative Breaks, and more.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Still can't find it?</h2>
+            <p>Email the Engaged Learning Office at <a href="mailto:umsi.engagement@umich.edu">umsi.engagement@umich.edu</a> and tell us which page you were looking for.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>University of Michigan School of Information | <a href="https://www.si.umich.edu/programs/engaged-learning/about-engaged-learning-office">Engaged Learning Office</a></p>
+        <address>
+            <a href="mailto:umsi.engagement@umich.edu">umsi.engagement@umich.edu</a>
+        </address>
+        <p>&copy; <span id="year"></span> Regents of the University of Michigan</p>
+    </footer>
+
+    <script>
+        document.getElementById("year").innerHTML = new Date().getFullYear();
+    </script>
+</body>
+</html>
